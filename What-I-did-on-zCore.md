@@ -9,3 +9,5 @@ This is a summary of my works on zCore, from 2020/6/8.
 - Somehow fix pci on qemu, see [rcore-os/zCore#56](https://github.com/rcore-os/zCore/issues/56) [rcore-os/zCore#57](https://github.com/rcore-os/zCore/issues/57)
 
 ### 2020/6/15-2020/6/21
+
+- Fix some contiguous vmo tests, see [rcore-os/zCore#62](https://github.com/rcore-os/zCore/issues/62) [rcore-os/zCore#63](https://github.com/rcore-os/zCore/issues/63)
