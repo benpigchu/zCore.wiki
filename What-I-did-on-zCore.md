@@ -1,0 +1,11 @@
+This is a summary of my works on zCore, from 2020/6/8.
+
+[Issues involves me](https://github.com/rcore-os/zCore/issues?q=involves%3Abenpigchu+)
+
+[My PR](https://github.com/rcore-os/zCore/pulls?q=is%3Apr+author%3Abenpigchu+)
+
+### 2020/6/8-2020/6/15
+
+- Somehow fix pci on qemu, see rcore-os/zCore#56 rcore-os/zCore#57
+
+### 2020/6/15-2020/6/21
