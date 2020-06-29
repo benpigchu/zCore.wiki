@@ -11,3 +11,7 @@ This is a summary of my works on zCore, from 2020/6/8.
 ### 2020/6/15-2020/6/21
 
 - Fix some contiguous vmo tests, see [rcore-os/zCore#62](https://github.com/rcore-os/zCore/issues/62) [rcore-os/zCore#63](https://github.com/rcore-os/zCore/issues/63)
+
+### 2020/6/22-2020/6/28
+
+- Add vmar core-tests to CI, see [rcore-os/zCore#71](https://github.com/rcore-os/zCore/issues/71) [rcore-os/zCore#74](https://github.com/rcore-os/zCore/issues/74)
