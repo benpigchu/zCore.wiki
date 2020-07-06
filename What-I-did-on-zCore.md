@@ -15,3 +15,8 @@ This is a summary of my works on zCore, from 2020/6/8.
 ### 2020/6/22-2020/6/28
 
 - Add vmar core-tests to CI, see [rcore-os/zCore#71](https://github.com/rcore-os/zCore/issues/71) [rcore-os/zCore#74](https://github.com/rcore-os/zCore/issues/74)
+
+### 2020/6/22-2020/6/28
+
+- Investigation on exception channel, see [rcore-os/zCore#68](https://github.com/rcore-os/zCore/issues/68)
+- Complete the task_kill, see [rcore-os/zCore#72](https://github.com/rcore-os/zCore/issues/72) and [rcore-os/zCore#90](https://github.com/rcore-os/zCore/issues/90) 
